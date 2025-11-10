@@ -1,0 +1,33 @@
+﻿:root {
+    color-scheme: light;
+}
+
+[data-theme="dark"] {
+    --bg-soft: #0f172a;
+    --app-surface: #1e293b;
+    --text-primary: #e2e8f0;
+    --accent-color: #38bdf8;
+    --accent-dark: #0284c7;
+    background: #020617;
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] body {
+    background: #020617;
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .container {
+    background: var(--app-surface);
+    color: var(--text-primary);
+}
+
+.print-only {
+    display: none;
+}
+
+@media print {
+    .print-only {
+        display: block;
+    }
+}

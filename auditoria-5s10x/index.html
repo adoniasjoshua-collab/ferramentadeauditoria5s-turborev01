@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Auditoria 5S 10X</title>
+        <link rel="icon" href="assets/img/logo.png" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="assets/css/theme.css" />
+        <link rel="stylesheet" href="assets/css/theme-smartlean.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Auditoria 5S 10X</h1>
+            <button type="button" data-toggle-theme>Alternar tema</button>
+        </header>
+        <main>
+            <section class="container">
+                <h2>Identificação</h2>
+                <form class="grid grid-2" data-welcome-form>
+                    <label>
+                        Nome do auditor
+                        <input name="auditor" required />
+                    </label>
+                    <!-- [copy-only] Cargo → Responsável -->
+                    <label>
+                        Responsável
+                        <input name="cargo" required />
+                    </label>
+                    <label>
+                        Ramo / setor auditado
+                        <select name="setor" data-sector-select required>
+                            <option value="">Selecione</option>
+                        </select>
+                    </label>
+                    <!-- [copy-only] Área auditada → Local|Empresa auditada -->
+                    <label>
+                        Local|Empresa auditada
+                        <input name="area" required />
+                    </label>
+                    <div>
+                        <button type="submit">Iniciar auditoria</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+        <script type="module" src="assets/js/main.js"></script>
+    </body>
+</html>
